@@ -1,0 +1,174 @@
+{
+  "tasks": [
+    {
+      "id": "3b6a",
+      "text": "task1",
+      "description": "update assigned to and owner",
+      "deadline": "2026-02-08",
+      "completed": false,
+      "isEdditing": false,
+      "ownerId": "1",
+      "assignedTo": "bfcd"
+    },
+    {
+      "id": "51e2",
+      "text": "task2",
+      "description": "start",
+      "deadline": "2026-02-01",
+      "completed": false,
+      "isEdditing": false,
+      "ownerId": "1",
+      "assignedTo": "8492"
+    },
+    {
+      "id": "1069",
+      "text": "task3",
+      "description": "task3: ",
+      "deadline": "2026-02-02",
+      "completed": true,
+      "isEdditing": false,
+      "ownerId": "1",
+      "assignedTo": "8492"
+    },
+    {
+      "id": "5355",
+      "text": "task4",
+      "description": "new task",
+      "deadline": "2026-02-03",
+      "completed": true,
+      "isEdditing": false,
+      "ownerId": null,
+      "assignedTo": "1"
+    },
+    {
+      "id": "d26d",
+      "text": "task5",
+      "description": "new Description\n",
+      "deadline": "2026-02-03",
+      "completed": false,
+      "isEdditing": false,
+      "ownerId": "1",
+      "assignedTo": "1"
+    },
+    {
+      "id": "b4e2",
+      "text": "LibiTask1",
+      "description": "LibiTask1: ",
+      "deadline": "2026-02-04",
+      "completed": true,
+      "isEdditing": false,
+      "ownerId": "1",
+      "assignedTo": "b2f4"
+    },
+    {
+      "id": "3051",
+      "text": "LibiTask2",
+      "description": "LibiTask2: ",
+      "deadline": "2026-02-01",
+      "completed": true,
+      "isEdditing": false,
+      "ownerId": "1",
+      "assignedTo": "b2f4"
+    },
+    {
+      "id": "025f",
+      "text": "LibiTask3",
+      "description": "LibiTask3: ",
+      "deadline": "2026-02-04",
+      "completed": false,
+      "isEdditing": false,
+      "ownerId": "1",
+      "assignedTo": "b2f4"
+    },
+    {
+      "id": "1082",
+      "text": "tamarTask",
+      "description": "tamarTask: good luck",
+      "deadline": "2026-02-08",
+      "completed": true,
+      "isEdditing": false,
+      "ownerId": "1",
+      "assignedTo": "3e00"
+    },
+    {
+      "id": "4701",
+      "text": "Noa",
+      "description": "Noa: ",
+      "deadline": "2026-02-09",
+      "completed": false,
+      "isEdditing": false,
+      "ownerId": "1",
+      "assignedTo": "b1ed"
+    },
+    {
+      "id": "7fb2",
+      "text": "Noa",
+      "description": "Noa: ",
+      "deadline": "2026-02-03",
+      "completed": false,
+      "isEdditing": false,
+      "ownerId": "1",
+      "assignedTo": "1c4f"
+    },
+    {
+      "id": "7a75",
+      "text": "all",
+      "description": "all: ",
+      "deadline": "2026-02-09",
+      "completed": false,
+      "isEdditing": false,
+      "ownerId": "1",
+      "assignedTo": null
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "Noa",
+      "password": "1234",
+      "role": "admin"
+    },
+    {
+      "id": "8492",
+      "username": "n",
+      "password": "1",
+      "role": "user"
+    },
+    {
+      "id": "06d0",
+      "username": "m",
+      "password": "2",
+      "role": "user"
+    },
+    {
+      "id": "b2f4",
+      "username": "Libi",
+      "password": "1111",
+      "role": "user"
+    },
+    {
+      "id": "bfcd",
+      "username": "Rut",
+      "password": "2222",
+      "role": "user"
+    },
+    {
+      "id": "b1ed",
+      "username": "j",
+      "password": "j",
+      "role": "user"
+    },
+    {
+      "id": "3e00",
+      "username": "t",
+      "password": "t",
+      "role": "user"
+    },
+    {
+      "id": "1c4f",
+      "username": "y",
+      "password": "y",
+      "role": "user"
+    }
+  ]
+}
